@@ -1,0 +1,26 @@
+{% extends 'hospiplan/base.html' %}
+{% block title %}Nouveau poste - HospiPlan{% endblock %}
+{% block body_id %}shift-create-page{% endblock %}
+{% block content %}
+<h1>Nouveau poste</h1>
+<div id="shift-create-message" class="message"></div>
+<form id="shift-create-form" class="simple-form">
+    <label>Unité de soin<br>
+        <select id="shift-care-unit" required>
+            <option value="">Sélectionner une unité</option>
+        </select>
+    </label>
+    <label>Type de garde<br>
+        <select id="shift-type" required>
+            <option value="">Sélectionner un type de garde</option>
+            <option value="jour">Garde de jour</option>
+            <option value="nuit">Garde de nuit</option>
+        </select>
+    </label>
+    <label>Début<br><input type="datetime-local" id="shift-start" required></label>
+    <label>Fin<br><input type="datetime-local" id="shift-end" required></label>
+    <label>Min staff<br><input type="number" id="shift-min" min="0" required></label>
+    <label>Max staff<br><input type="number" id="shift-max" min="1" required></label>
+    <button type="submit">Créer le poste</button>
+</form>
+{% endblock %}

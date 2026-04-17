@@ -1,0 +1,20 @@
+{% extends 'hospiplan/base.html' %}
+{% block title %}Nouvelle affectation - HospiPlan{% endblock %}
+{% block body_id %}assignment-page{% endblock %}
+{% block content %}
+<h1>Nouvelle affectation</h1>
+<div id="assignment-message" class="message"></div>
+<form id="assignment-form" class="simple-form">
+    <label>Soignant<br>
+        <select id="assignment-staff" required>
+            <option value="">Sélectionner un soignant</option>
+        </select>
+    </label>
+    <label>Poste<br>
+        <select id="assignment-shift" required>
+            <option value="">Sélectionner un poste</option>
+        </select>
+    </label>
+    <button type="submit">Créer l’affectation</button>
+</form>
+{% endblock %}

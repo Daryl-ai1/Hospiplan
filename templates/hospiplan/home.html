@@ -1,0 +1,25 @@
+{% extends 'hospiplan/base.html' %}
+{% block title %}Accueil - HospiPlan{% endblock %}
+{% block body_id %}home-page{% endblock %}
+{% block content %}
+<h1>Bienvenue sur HospiPlan</h1>
+<p>Gestion simple des plannings des soignants et des postes.</p>
+<div class="card-grid">
+    <a class="card" href="/ui/staff/">
+        <h2>Soignants</h2>
+        <p>Voir, ajouter, modifier et supprimer les membres du personnel.</p>
+    </a>
+    <a class="card" href="/ui/shifts/">
+        <h2>Postes</h2>
+        <p>Consulter les postes avec les unités et les types de garde.</p>
+    </a>
+    <a class="card" href="/ui/assignments/new/">
+        <h2>Nouvelle affectation</h2>
+        <p>Créer une affectation et valider automatiquement les contraintes.</p>
+    </a>
+    <a class="card" href="/ui/planning/">
+        <h2>Planning détaillé</h2>
+        <p>Voir les affectations existantes par poste et soignant.</p>
+    </a>
+</div>
+{% endblock %}

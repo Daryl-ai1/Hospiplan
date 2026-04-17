@@ -1,0 +1,29 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}HospiPlan{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'hospiplan/style.css' %}">
+</head>
+<body id="{% block body_id %}{% endblock %}">
+    <header>
+        <div class="brand">HospiPlan</div>
+        <nav>
+            <a href="/ui/staff/">Soignants</a>
+            <a href="/ui/shifts/">Postes</a>
+            <a href="/ui/shifts/new/">Nouveau poste</a>
+            <a href="/ui/assignments/new/">Nouvelle affectation</a>
+            <a href="/ui/planning/">Planning</a>
+        </nav>
+    </header>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+    <footer>
+        <span>HospiPlan — gestion simple des plannings</span>
+    </footer>
+    <script src="{% static 'hospiplan/app.js' %}"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{% extends 'hospiplan/base.html' %}
+{% block title %}Planning - HospiPlan{% endblock %}
+{% block body_id %}planning-page{% endblock %}
+{% block content %}
+<h1>Planning détaillé</h1>
+<div class="toolbar">
+    <button id="refresh-planning-btn">Rafraîchir</button>
+</div>
+<div id="planning-message" class="message"></div>
+<table class="list-table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Soignant</th>
+            <th>Poste</th>
+            <th>Unité</th>
+            <th>Type</th>
+            <th>Début</th>
+            <th>Fin</th>
+        </tr>
+    </thead>
+    <tbody id="planning-table-body"></tbody>
+</table>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends 'hospiplan/base.html' %}
+{% block title %}Postes - HospiPlan{% endblock %}
+{% block body_id %}shifts-page{% endblock %}
+{% block content %}
+<h1>Postes</h1>
+<div class="toolbar">
+    <a class="button-link" href="/ui/shifts/new/">Ajouter un poste</a>
+    <button id="refresh-shifts-btn">Rafraîchir</button>
+</div>
+<div id="shifts-message" class="message"></div>
+<table class="list-table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Unité</th>
+            <th>Type de garde</th>
+            <th>Début</th>
+            <th>Fin</th>
+            <th>Min</th>
+            <th>Max</th>
+        </tr>
+    </thead>
+    <tbody id="shifts-table-body"></tbody>
+</table>
+{% endblock %}
